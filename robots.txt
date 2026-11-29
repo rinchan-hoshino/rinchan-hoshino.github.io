@@ -1,0 +1,5 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://rinchan-hoshino.github.io/tokenscale/sitemap.xml
+Sitemap: https://rinchan-hoshino.github.io/schemagate/sitemap.xml
