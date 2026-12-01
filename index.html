@@ -4,17 +4,25 @@
     <meta charset="utf-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1" />
     <meta name="google-site-verification" content="dwKny7ncA91Oqz_QOBBCIvQhBTfeATMObNBpGcoyJjE" />
-    <title>Ration Workshop — Client-Side AI &amp; Cloud Engineering Tools</title>
+    <!-- Google tag (gtag.js) -->
+    <script async src="https://www.googletagmanager.com/gtag/js?id=G-DDKV825X66"></script>
+    <script>
+      window.dataLayer = window.dataLayer || [];
+      function gtag(){dataLayer.push(arguments);}
+      gtag('js', new Date());
+      gtag('config', 'G-DDKV825X66');
+    </script>
+    <title>Ration Workshop — Client-Side Prepress, FinOps &amp; Schema Tools</title>
     <meta
       name="description"
-      content="Precision zero-telemetry developer tools built by Ration Workshop: TokenScale AI &amp; Cloud FinOps Cost Simulators and SchemaGate JSON Schema &amp; Structured-Output Linter."
+      content="Zero-upload browser tools built by Ration Workshop: BleedBench print bleed and 300 DPI PDF preflight, TokenScale AI &amp; Cloud FinOps cost simulators, and SchemaGate JSON Schema linter."
     />
     <link rel="canonical" href="https://rinchan-hoshino.github.io/" />
     <meta property="og:type" content="website" />
-    <meta property="og:title" content="Ration Workshop — Client-Side AI &amp; Cloud Engineering Tools" />
+    <meta property="og:title" content="Ration Workshop — Client-Side Prepress, FinOps &amp; Schema Tools" />
     <meta
       property="og:description"
-      content="Precision zero-telemetry developer tools: TokenScale LLM API &amp; GPU FinOps calculators and SchemaGate structured-output linter."
+      content="Zero-upload browser tools: BleedBench print bleed &amp; PDF DPI preflight, TokenScale AI FinOps simulators, and SchemaGate JSON Schema linter."
     />
     <meta property="og:url" content="https://rinchan-hoshino.github.io/" />
     <script type="application/ld+json">
@@ -23,54 +31,56 @@
         "@type": "WebSite",
         "name": "Ration Workshop",
         "url": "https://rinchan-hoshino.github.io/",
-        "description": "Client-side AI & Cloud Infrastructure FinOps simulators and JSON Schema validation tools."
+        "description": "Client-side print prepress, AI FinOps simulation, and JSON Schema validation tools."
       }
     </script>
     <style>
       :root {
-        --bg-canvas: #F8FAFC;
+        --bg-page: #F6F7F8;
         --bg-surface: #FFFFFF;
-        --border-subtle: #E2E8F0;
-        --ink-primary: #0F172A;
-        --ink-secondary: #475569;
-        --accent: #1D4ED8;
-        --accent-hover: #1E40AF;
+        --border-line: #D5DAE0;
+        --text-primary: #14181F;
+        --text-secondary: #4E5865;
+        --accent: #0F5CE6;
+        --accent-hover: #0B48B8;
         --font-sans: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, "Helvetica Neue", Arial, sans-serif;
+        --radius: 2px;
       }
       * { box-sizing: border-box; }
       body {
         margin: 0;
         font-family: var(--font-sans);
-        font-size: 15px;
+        font-size: 14px;
         line-height: 1.65;
-        color: var(--ink-primary);
-        background: var(--bg-canvas);
+        color: var(--text-primary);
+        background: var(--bg-page);
+        font-variant-numeric: tabular-nums;
       }
       a { color: var(--accent); text-decoration: none; }
       a:hover { color: var(--accent-hover); text-decoration: underline; }
-      .container { max-width: 960px; margin: 0 auto; padding: 0 24px; }
+      .container { max-width: 1080px; margin: 0 auto; padding: 0 24px; }
       header {
         background: var(--bg-surface);
-        border-bottom: 1px solid var(--border-subtle);
-        padding: 28px 0 24px;
+        border-bottom: 1px solid var(--border-line);
+        padding: 26px 0 22px;
       }
       h1 {
-        margin: 0 0 8px;
-        font-size: clamp(26px, 3vw, 34px);
-        line-height: 1.22;
+        margin: 0 0 6px;
+        font-size: 32px;
+        line-height: 1.24;
         letter-spacing: -0.02em;
       }
-      .subtitle { margin: 0; color: var(--ink-secondary); max-width: 64ch; }
-      section { padding: 28px 0; border-bottom: 1px solid var(--border-subtle); }
+      .subtitle { margin: 0; color: var(--text-secondary); max-width: 65ch; }
+      section { padding: 28px 0; border-bottom: 1px solid var(--border-line); }
       h2 { font-size: 20px; margin: 0 0 14px; letter-spacing: -0.015em; }
-      h3 { font-size: 15px; margin: 0 0 6px; }
-      .grid-2 {
+      h3 { font-size: 14px; font-weight: 700; margin: 0 0 6px; }
+      .grid-3 {
         display: grid;
-        grid-template-columns: repeat(2, minmax(0, 1fr));
+        grid-template-columns: repeat(3, minmax(0, 1fr));
         gap: 1px;
-        background: var(--border-subtle);
-        border: 1px solid var(--border-subtle);
-        border-radius: 8px;
+        background: var(--border-line);
+        border: 1px solid var(--border-line);
+        border-radius: var(--radius);
         overflow: hidden;
       }
       .card {
@@ -80,7 +90,7 @@
         flex-direction: column;
         gap: 10px;
       }
-      .card p { margin: 0; color: var(--ink-secondary); }
+      .card p { margin: 0; color: var(--text-secondary); }
       .links {
         list-style: none;
         padding: 0;
@@ -91,12 +101,12 @@
         font-size: 14px;
       }
       footer {
-        padding: 24px 0 36px;
-        font-size: 13px;
-        color: var(--ink-secondary);
+        padding: 22px 0 32px;
+        font-size: 12.5px;
+        color: var(--text-secondary);
       }
-      @media (max-width: 720px) {
-        .grid-2 { grid-template-columns: 1fr; }
+      @media (max-width: 860px) {
+        .grid-3 { grid-template-columns: 1fr; }
       }
     </style>
   </head>
@@ -105,7 +115,7 @@
       <div class="container">
         <h1>Ration Workshop</h1>
         <p class="subtitle">
-          Precision client-side AI FinOps simulators and developer schema tools. 100% static, zero backend dependencies, instant shareable outputs.
+          Client-side print prepress, AI FinOps simulators, and JSON Schema tools. 100% static, zero backend uploads, instant local execution.
         </p>
       </div>
     </header>
@@ -113,8 +123,22 @@
     <main>
       <section>
         <div class="container">
-          <h2>Developer Tools</h2>
-          <div class="grid-2">
+          <h2>Browser tools</h2>
+          <div class="grid-3">
+            <div class="card">
+              <h3><a href="https://rinchan-hoshino.github.io/bleedbench/">BleedBench — Print Bleed &amp; 300 DPI PDF Preflight</a></h3>
+              <p>
+                Local prepress lightbox for Amazon KDP covers, IngramSpark wraps, and flat print PDFs. Check bleed, spine width, white edges, and real CTM effective DPI, then mirror-extend bleed or inject TrimBox and BleedBox locally.
+              </p>
+              <ul class="links">
+                <li><a href="https://rinchan-hoshino.github.io/bleedbench/kdp-cover-calculator/">KDP Cover Calculator</a></li>
+                <li><a href="https://rinchan-hoshino.github.io/bleedbench/pdf-dpi-checker/">PDF DPI Checker</a></li>
+                <li><a href="https://rinchan-hoshino.github.io/bleedbench/canva-kdp-bleed-fix/">Canva Bleed Fix</a></li>
+                <li><a href="https://rinchan-hoshino.github.io/bleedbench/pdf-trimbox-bleedbox-fixer/">TrimBox &amp; BleedBox Fixer</a></li>
+                <li><a href="https://rinchan-hoshino.github.io/bleedbench/kdp/6x9-paperback/">6 &times; 9 KDP Paperback</a></li>
+              </ul>
+            </div>
+
             <div class="card">
               <h3><a href="https://rinchan-hoshino.github.io/tokenscale/">TokenScale — AI &amp; Cloud FinOps Cost Simulators</a></h3>
               <p>
@@ -126,8 +150,6 @@
                 <li><a href="https://rinchan-hoshino.github.io/tokenscale/llm-vram-calculator/">GPU VRAM Sizing</a></li>
                 <li><a href="https://rinchan-hoshino.github.io/tokenscale/gpu-vs-api-breakeven/">GPU vs API Break-Even</a></li>
                 <li><a href="https://rinchan-hoshino.github.io/tokenscale/cloud-egress-calculator/">Cloud Egress</a></li>
-                <li><a href="https://rinchan-hoshino.github.io/tokenscale/rag-vector-cost-calculator/">RAG Vector DB</a></li>
-                <li><a href="https://rinchan-hoshino.github.io/tokenscale/voice-ai-cost-calculator/">Voice AI</a></li>
               </ul>
             </div>
 
@@ -148,20 +170,18 @@
 
       <section>
         <div class="container">
-          <h2>Popular LLM API Pricing Calculators &amp; Comparisons</h2>
+          <h2>Popular print &amp; FinOps presets</h2>
           <ul class="links">
+            <li><a href="https://rinchan-hoshino.github.io/bleedbench/kdp/6x9-paperback/">KDP 6 &times; 9 Paperback</a></li>
+            <li><a href="https://rinchan-hoshino.github.io/bleedbench/kdp/5.5x8.5-paperback/">KDP 5.5 &times; 8.5 Paperback</a></li>
+            <li><a href="https://rinchan-hoshino.github.io/bleedbench/kdp/6x9-hardcover/">KDP 6 &times; 9 Hardcover</a></li>
+            <li><a href="https://rinchan-hoshino.github.io/bleedbench/ingramspark/6x9-paperback/">IngramSpark 6 &times; 9 Paperback</a></li>
+            <li><a href="https://rinchan-hoshino.github.io/bleedbench/print/us-business-card-3.5x2/">US Business Card Bleed</a></li>
+            <li><a href="https://rinchan-hoshino.github.io/bleedbench/print/a4-flyer-bleed/">A4 Flyer Bleed</a></li>
             <li><a href="https://rinchan-hoshino.github.io/tokenscale/models/gpt-6-2-astra-pricing/">GPT-6.2 Astra Pricing</a></li>
-            <li><a href="https://rinchan-hoshino.github.io/tokenscale/models/gpt-6-2-sol-pricing/">GPT-6.2 Sol Pricing</a></li>
             <li><a href="https://rinchan-hoshino.github.io/tokenscale/models/claude-opus-5-5-pricing/">Claude Opus 5.5 Pricing</a></li>
-            <li><a href="https://rinchan-hoshino.github.io/tokenscale/models/claude-sonnet-5-5-pricing/">Claude Sonnet 5.5 Pricing</a></li>
             <li><a href="https://rinchan-hoshino.github.io/tokenscale/models/gemini-4-carbon-pricing/">Gemini 4 Carbon Pricing</a></li>
-            <li><a href="https://rinchan-hoshino.github.io/tokenscale/models/gemini-4-neon-pricing/">Gemini 4 Neon Pricing</a></li>
             <li><a href="https://rinchan-hoshino.github.io/tokenscale/models/deepseek-v4-pro-pricing/">DeepSeek V4 Pro Pricing</a></li>
-            <li><a href="https://rinchan-hoshino.github.io/tokenscale/models/grok-4-7-pricing/">Grok 4.7 Pricing</a></li>
-            <li><a href="https://rinchan-hoshino.github.io/tokenscale/compare/gpt-6-2-astra-vs-claude-opus-5-5/">GPT-6.2 Astra vs Claude Opus 5.5</a></li>
-            <li><a href="https://rinchan-hoshino.github.io/tokenscale/compare/gpt-6-2-sol-vs-claude-sonnet-5-5/">GPT-6.2 Sol vs Claude Sonnet 5.5</a></li>
-            <li><a href="https://rinchan-hoshino.github.io/tokenscale/compare/deepseek-v4-pro-vs-claude-sonnet-5-5/">DeepSeek V4 Pro vs Claude Sonnet 5.5</a></li>
-            <li><a href="https://rinchan-hoshino.github.io/tokenscale/compare/gpt-6-luna-vs-claude-haiku-5-5/">GPT-6 Luna vs Claude Haiku 5.5</a></li>
           </ul>
         </div>
       </section>
@@ -171,6 +191,8 @@
       <div class="container">
         Ration Workshop &middot;
         <a href="https://github.com/rinchan-hoshino">GitHub</a> &middot;
+        <a href="https://rinchan-hoshino.github.io/sitemap.xml">Root Sitemap</a> &middot;
+        <a href="https://rinchan-hoshino.github.io/bleedbench/sitemap.xml">BleedBench Sitemap</a> &middot;
         <a href="https://rinchan-hoshino.github.io/tokenscale/sitemap.xml">TokenScale Sitemap</a> &middot;
         <a href="https://rinchan-hoshino.github.io/schemagate/sitemap.xml">SchemaGate Sitemap</a> &middot;
         <a href="https://rinchan-hoshino.github.io/robots.txt">robots.txt</a>
