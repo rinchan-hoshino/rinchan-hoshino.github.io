@@ -2,6 +2,4 @@ User-agent: *
 Allow: /
 
 Sitemap: https://rinchan-hoshino.github.io/sitemap.xml
-Sitemap: https://rinchan-hoshino.github.io/bleedbench/sitemap.xml
-Sitemap: https://rinchan-hoshino.github.io/tokenscale/sitemap.xml
 Sitemap: https://rinchan-hoshino.github.io/schemagate/sitemap.xml

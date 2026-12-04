@@ -8,23 +8,9 @@
     d="M 30 8 L 70 8 Q 78 26 92 36 L 92 68 L 70 90 L 30 90 L 8 68 L 8 36 Q 22 26 30 8 Z"
     fill="#2563EB"
   />
-  <!-- Modular 4-quadrant workshop bento with elevated spark tile (16x 4x4px squares on 4n grid) -->
-  <g fill="#FFFFFF">
-    <rect x="36" y="36" width="4" height="4" />
-    <rect x="40" y="36" width="4" height="4" />
-    <rect x="36" y="40" width="4" height="4" />
-    <rect x="40" y="40" width="4" height="4" />
-    <rect x="56" y="32" width="4" height="4" />
-    <rect x="60" y="32" width="4" height="4" />
-    <rect x="56" y="36" width="4" height="4" />
-    <rect x="60" y="36" width="4" height="4" />
-    <rect x="36" y="56" width="4" height="4" />
-    <rect x="40" y="56" width="4" height="4" />
-    <rect x="36" y="60" width="4" height="4" />
-    <rect x="40" y="60" width="4" height="4" />
-    <rect x="56" y="56" width="4" height="4" />
-    <rect x="60" y="56" width="4" height="4" />
-    <rect x="56" y="60" width="4" height="4" />
-    <rect x="60" y="60" width="4" height="4" />
-  </g>
+  <!-- Modular 4-quadrant Ration Workshop bento with elevated spark tile (seam-free) (16x 4x4px squares on 4n grid, merged seam-free path) -->
+  <path
+    d="M 56 32 H 64 V 40 H 56 Z M 36 36 H 44 V 44 H 36 Z M 36 56 H 44 V 64 H 36 Z M 56 56 H 64 V 64 H 56 Z"
+    fill="#FFFFFF"
+  />
 </svg>
